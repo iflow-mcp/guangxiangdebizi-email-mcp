@@ -1,0 +1,7 @@
+EMAIL_PROVIDER=smtp
+SMTP_HOST=smtp.test.com
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=test@test.com
+SMTP_PASS=test123
+DEFAULT_FROM_EMAIL=test@test.com

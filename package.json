@@ -1,10 +1,10 @@
 {
-  "name": "email-mcp",
+  "name": "@iflow-mcp/guangxiangdebizi-email-mcp",
   "version": "1.0.0",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "email-mcp-server": "dist/index.js"
+    "iflow-mcp-guangxiangdebizi-email-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
@@ -33,4 +33,4 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.8.3"
   }
-} 
+}
